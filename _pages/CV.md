@@ -21,6 +21,7 @@ redirect_from:
 
 <h2>Talks/Presentation</h2>
 <ul>
+<li> <div class="container"> <span class="left">IAS Coffee Talk</span> <span class="right">2026</span> <span class="center">&nbsp;</span> </div>NYC</li>
 <li> <div class="container"> <span class="left">Columbia THEA Seminar</span> <span class="right">2026</span> <span class="center">&nbsp;</span> </div>NYC</li>
 <li> <div class="container"> <span class="left">Harvard CfA High Energy Seminar</span> <span class="right">2026</span> <span class="center">&nbsp;</span> </div>Boston</li>
 <li> <div class="container"> <span class="left">MIT Monday Afternoon Talks</span> <span class="right">2026</span> <span class="center">&nbsp;</span> </div>Boston</li>
@@ -44,6 +45,7 @@ redirect_from:
 <li> <div class="container"> <span class="left">Princeton Astro Coffee</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>Princeton</li>
 <li> <div class="container"> <span class="left">Columbia Astro Seminar</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>NYC</li>
 <li> <div class="container"> <span class="left">MIT Monday Afternoon Talks</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>Boston</li>
+<li> <div class="container"> <span class="left">IAS Coffee Talk</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>NYC</li>
 <li> <div class="container"> <span class="left">Swiss Physical Society meeting</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>Zurich</li>
 <li> <div class="container"> <span class="left">New ideas on the origin of black hole mergers (Invited)</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>Copenhagen</li>
 <li> <div class="container"> <span class="left">LISA Symposium Poster</span> <span class="right">2024</span> <span class="center">&nbsp;</span> </div>Dublin</li>
