@@ -81,7 +81,7 @@ redirect_from:
 </ul>
 
 <h2>Teaching</h2>
-<div class="container"> <span class="left">Guest lecture on Close Binary Stars at NYU Undergraduate Astrophysics</span> <span class="right">Fall 2026</span> <span class="center">&nbsp;</span> </div>
+<div class="container"> <span class="left">Guest lecture on Close Binary Stars at NYU Undergraduate Astrophysics Course</span> <span class="right">Fall 2026</span> <span class="center">&nbsp;</span> </div>
 <h3>Teaching Assistance</h3>
 <ul>
 <li> <div class="container"> <span class="left">Astrobiology Proseminar</span> <span class="right">Fall 2024</span> <span class="center">&nbsp;</span> </div></li>
