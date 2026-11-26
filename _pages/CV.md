@@ -80,7 +80,9 @@ redirect_from:
 <li> <div class="container"> <span class="left">Gravitational Wave Astrophysics</span> <span class="right">2021</span> <span class="center">&nbsp;</span> </div>Copenhagen</li> 
 </ul>
 
-<h2>Teaching Assistance</h2>
+<h2>Teaching</h2>
+<div class="container"> <span class="left">Guest lecture on Close Binary Stars at NYU Undergraduate Astrophysics</span> <span class="right">Fall 2026</span> <span class="center">&nbsp;</span> </div>
+<h3>Teaching Assistance</h3>
 <ul>
 <li> <div class="container"> <span class="left">Astrobiology Proseminar</span> <span class="right">Fall 2024</span> <span class="center">&nbsp;</span> </div></li>
 <li> <div class="container"> <span class="left">Computational methods for radiative transfer</span> <span class="right">Spring 2024</span> <span class="center">&nbsp;</span> </div></li>
