@@ -14,11 +14,11 @@ redirect_from:
 <i><b> Mudit Garg</b>, Yan-Fei Jiang<br></i>
 2026, Submitted to ApJ <a href = "https://scixplorer.org/abs/2026arXiv261017212G/abstract"  target="_blank"> [SciX] </a>
 
+### Published
+
 * "Gas-induced gravitational-wave dephasing and accretion periodicities of live post-Newtonian massive black hole binaries: warm disk"<br>
 <i><b> Mudit Garg</b>, Alessia Franchini, Alessandro Lupi<br></i>
-2026, Submitted to ApJ <a href = "https://scixplorer.org/abs/2026arXiv260620787G/abstract"  target="_blank"> [SciX] </a>
-
-### Published
+2026, Accepted by ApJ <a href = "https://scixplorer.org/abs/2026arXiv260620787G/abstract"  target="_blank"> [SciX] </a>
 
 * "Chaotic migration of LISA Extreme Mass Ratio Inspirals in a turbulent accretion disk: effect on waveform de-phasing"<br>
 <i><b> Mudit Garg</b>, Lucio Mayer, Yinhao Wu, Yacine Ali-Ha\"imoud, Douglas N.C. Lin<br></i>
